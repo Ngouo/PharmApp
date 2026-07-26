@@ -39,7 +39,15 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'tailwind',
+    'theme',
     "Users",
+]
+
+TAILWIND_APP_NAME = 'theme'
+NPM_BIN_PATH = r"C:/Program Files/nodejs/npm.cmd"
+INTERNAL_IPS = [
+    "127.0.0.1",
 ]
 
 MIDDLEWARE = [
